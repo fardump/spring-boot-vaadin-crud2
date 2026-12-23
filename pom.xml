@@ -15,7 +15,7 @@
     <description>spring-boot-vaadin-crud</description>
     <properties>
         <java.version>25</java.version>
-        <vaadin.version>25.3.10</vaadin.version>
+        <vaadin.version>25.4.0</vaadin.version>
     </properties>
 
     <dependencyManagement>
@@ -34,7 +34,7 @@
         <dependency>
             <groupId>com.vaadin</groupId>
             <artifactId>vaadin-spring-boot-starter</artifactId>
-            <version>25.3.10</version>
+            <version>25.4.0</version>
         </dependency>
         <!-- Development mode only: optional, so it is left out of the production fat-jar -->
         <dependency>
